@@ -5,6 +5,8 @@
 
 **제작: arqhive** · **최신 버전: [v1.0f](../../releases/tag/v1.0f)** (완성판)
 
+**소개 페이지: [arqhive 한글 패치 아카이브](https://arqhive.vercel.app/korean-translation/totsugeki-famicom-wars)**
+
 - 대사 전체를 한글화했습니다(미션 24개의 무전 대사·목표, 스토리 무비 자막 13편).
 - 메뉴 전체를 한글화했습니다(메인 메뉴, 설정, 유닛 설명, 메모리카드 메시지).
 - 타이틀 로고, 시작할 때 나오는 경고 화면, 디스크 배너 그림을 한글화했습니다.
